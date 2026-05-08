@@ -1,0 +1,8 @@
+rootProject.name = 'libre-ide'
+
+include 'project-manager'
+include 'plugin-api'
+include 'code-editor'
+include 'ide-ui'
+include 'themes'
+include 'statusbar'
